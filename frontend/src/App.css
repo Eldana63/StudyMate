@@ -1,0 +1,91 @@
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: 'Segoe UI', sans-serif;
+
+  background:
+    radial-gradient(circle at top left, #f9deed, transparent 40%),
+    radial-gradient(circle at bottom right, #c3d7f0, transparent 40%),
+    #faf8fc;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px;
+}
+
+.app {
+  width: 100%;
+  max-width: 750px;
+  min-height: 50px;
+
+  background: white;
+  padding: 40px;
+
+  border-radius: 25px;
+
+  box-shadow: 0 10px 35px rgba(160, 123, 184, 0.15);
+}
+
+h1 {
+  color: #BD78A8;
+  font-size: 38px;
+}
+
+h2 {
+  color: #668BB8;
+  font-size: 23px;
+}
+
+p {
+  color: #81758B;
+  line-height: 1.7;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.brand-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 15px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 27px;
+  box-shadow: 0 4px 12px rgba(189, 120, 168, 0.15);
+}
+
+.brand h1 {
+  margin: 0;
+}
+
+.welcome {
+  margin-top: 35px;
+}
+
+.greeting {
+  color: #B879A7;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.welcome h2 {
+  color: #51415E;
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+.welcome p:last-child {
+  color: #81758B;
+  font-size: 15px;
+}

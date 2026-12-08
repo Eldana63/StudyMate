@@ -5,7 +5,7 @@ from llama_index.embeddings.huggingface import HuggingFaceEmbedding
 from dotenv import load_dotenv
 from llama_index.llms.google_genai import GoogleGenAI
 
-'''print("Files in project folder:")
+print("Files in project folder:")
 
 for file in os.listdir("."):
     print(file)
@@ -64,8 +64,7 @@ response = query_engine.query(query)
 # STEP 11: Display the answer
 print("\nStudyMate Answer:")
 print(response)
-'''
-import pickle
+
 
 # Load chunks
 with open("chunks.pkl", "rb") as file:

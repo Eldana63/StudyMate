@@ -5,6 +5,7 @@ from llama_index.core import Settings
 from llama_index.llms.google_genai import GoogleGenAI
 from pathlib import Path
 from pydantic import BaseModel
+from fastapi.middleware.cors import CORSMiddleware
 from fastapi import FastAPI
 from llama_index.core import VectorStoreIndex
 from llama_index.embeddings.huggingface import HuggingFaceEmbedding
@@ -25,6 +26,13 @@ llm = GoogleGenAI(
 )
 
 app = FastAPI(title="StudyMate API")
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=["http://localhost:5173"],
+    allow_credentials=True,
+    allow_methods=["*"],
+    allow_headers=["*"],
+)
 @app.get("/")
 def home():
     return {
