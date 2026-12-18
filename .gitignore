@@ -3,6 +3,8 @@ __pycache__/
 .env
 *.pyc
 data/
+embedded_nodes.pkl
+*.pkl
 chunks.pkl
 desktop.ini
 .vscode
