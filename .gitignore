@@ -6,3 +6,5 @@ data/
 chunks.pkl
 desktop.ini
 .vscode
+*.db
+uploads/
